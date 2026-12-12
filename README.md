@@ -1,15 +1,13 @@
-``` 
- __        _        _   __                            
-[  |      (_)      / |_[  |                           
- | |--.   __      `| |-'| |--.  .---.  _ .--.  .---.  
- | .-. | [  |      | |  | .-. |/ /__\\[ `/'`\]/ /__\\ 
- | | | |  | |  _   | |, | | | || \__., | |    | \__., 
-[___]|__][___])_/  \__/[___]|__]'.__.'[___]    '.__.' 
+# Hello, welcome to my GitHub! 👋
 
-```
+## I'm Alexey Shott
+Junior game developer & backend developer. Here you can find my pet projects.
 
-Junior-dev
+## Tech stack
+- **Python:** Django, Django REST Framework
+- **C#:** Unity
+- **Other:** Linux, Git/GitHub
 
-Stack knowlage:
- - Python: Basic, Django
- - C#: Unity, Visual Studio
+## Projects
+- **MentoriaEdu** — educational platform (Django, React, PostgreSQL)
+- **Happy Hell City** — city builder game in Unity
