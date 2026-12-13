@@ -18,3 +18,5 @@ Junior game developer & backend developer. Here you can find my pet projects.
 ## Projects
 - **MentoriaEdu** - educational platform (Django, React, PostgreSQL)
 - **Happy Hell City** -  city builder game in Unity
+- **Oxygen** - my course-work, simple shop (Django, PostgreSQL)
+- **AiEmotionalBot** - Telegramm-bot, which can you talking about your problem
