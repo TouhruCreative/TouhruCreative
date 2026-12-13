@@ -9,5 +9,5 @@ Junior game developer & backend developer. Here you can find my pet projects.
 - **Other:** Linux, Git/GitHub
 
 ## Projects
-- **MentoriaEdu** — educational platform (Django, React, PostgreSQL)
-- **Happy Hell City** — city builder game in Unity
+- **MentoriaEdu** - educational platform (Django, React, PostgreSQL)
+- **Happy Hell City** -  city builder game in Unity
